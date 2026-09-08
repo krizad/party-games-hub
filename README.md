@@ -6,6 +6,8 @@
 [![Next.js](https://img.shields.io/badge/Next.js-14-black.svg)](https://nextjs.org)
 [![Socket.io](https://img.shields.io/badge/Socket.io-4-white.svg)](https://socket.io)
 
+> **▶ Live demo:** [game-hub.krizad.com](https://game-hub.krizad.com) — open a room, share the code, and play with friends.
+
 A collection of real-time party games you can play with friends over the internet — no accounts, no database, just open a room and share the code.
 
 Built as a **fork-friendly open-source project**: every game is registered in one central registry, so adding a new game touches a small, predictable set of files.
